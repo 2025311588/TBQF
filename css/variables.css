@@ -1,0 +1,9 @@
+:root {
+    /* Cores */
+    --letter-color: #b2b554;
+    --background-color: rgb(50, 50, 50);
+    --bodybackground-color:rgb(50, 50, 50);
+    --destack-color:rgb(128, 131, 78);
+    --letter-colorh1: rgb(109, 110, 64);
+    --border-color: purple;
+}

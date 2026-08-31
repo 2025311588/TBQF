@@ -1,0 +1,123 @@
+.sobre{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px var(--destack-color) solid;
+}
+
+.formulaacido{
+  width: 200px;
+  height: auto;
+  border: 1px var(--destack-color) solid;
+}
+
+.lagoacido{
+  width: 200px;
+  height: auto;
+  border: 1px var(--destack-color) solid;
+}
+
+.analisereal{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px var(--destack-color) solid;
+}
+
+.analiseobra{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px var(--destack-color) solid;
+}
+
+.obra{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px var(--destack-color) solid;
+}
+
+.perguntas{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px var(--destack-color) solid;
+}
+
+.referencias{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px var(--destack-color) solid;
+}
+
+.botao{
+  display: flex;
+  justify-content: center;
+  background-color: var(--background-color);
+  color: var(--letter-color);
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Animação css */
+
+
+.titulo-animado {
+  font-size: 2.8rem;
+  color: #ffffff !important; /* Força o texto a ficar branco para contraste */
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+  margin-bottom: 10px;
+  text-decoration: none !important; /* Remove o sublinhado padrão do seu projeto neste título */
+  
+  /* Animação de pulso sutil */
+  animation: pulsoTexto 3s ease-in-out infinite alternate;
+}
+
+.subtitulo-banner {
+  font-size: 1.2rem;
+  color: blanchedalmond;
+  font-weight: 300;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Efeito de flutuação vertical para a Logo */
+@keyframes flutuar {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Brilho dinâmico no texto */
+@keyframes pulsoTexto {
+  0% { transform: scale(1); opacity: 0.95; }
+  100% { transform: scale(1.03); opacity: 1; text-shadow: 0 4px 25px var(--background-color); }
+}
+
+/* Responsivo */
+
+@media (max-width: 768px) {
+  .banner-animado {
+    min-height: 220px; /* Reduz a altura em telas pequenas */
+    padding: 25px 15px;
+  }
+  
+  .titulo-animado {
+    font-size: 2rem; /* Diminui a fonte no celular para não quebrar linha agressivamente */
+  }
+
+  .subtitulo-banner {
+    font-size: 1rem;
+  }
+
+  .logo {
+    width: 90px; /* Diminui o tamanho do escudo/logo */
+  }
+}
